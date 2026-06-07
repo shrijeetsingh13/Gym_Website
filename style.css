@@ -6,7 +6,7 @@
   --surface-light: #23262d;
   --text: #f7f7f2;
   --muted: #b9bdc7;
-  --accent: #e8ff4f;
+  --accent: #101d21;
   --accent-dark: #cce136;
   --line: #30343d;
 }
@@ -86,7 +86,7 @@ a {
 
 .eyebrow {
   margin: 0 0 10px;
-  color: var(--accent);
+  color: var(--text);
   font-size: 0.82rem;
   font-weight: 800;
   letter-spacing: 0;
@@ -128,18 +128,19 @@ h3 {
   justify-content: center;
   min-height: 55px;
   padding: 0 20px;
-  color: #111;
+  color: var(--text);
   background: var(--accent);
   border: 0;
   font-weight: 800;
   cursor: pointer;
   border-radius: 6px;
-  transition: background 0.3s, transform 0.3s;
+  transition: background 0.3s, transform 0.3s, color 0.3s;
 }
 
 .button:hover {
   background: var(--accent-dark);
   transform: scale(1.05);
+  color: #202020;
 }
 
 .section {
@@ -185,6 +186,10 @@ h3 {
 .price-card.featured {
   color: #111;
   background: var(--accent);
+}
+
+.price-card.featured *{
+  color: var(--text) !important;
 }
 
 .price-card.featured p {
